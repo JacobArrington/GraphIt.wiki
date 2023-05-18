@@ -11,4 +11,3 @@
 - `/comments/:id`: Show details of a comment, where `:id` is the ID of the comment.
 - `/comments/:id/edit`: A form for editing a comment.
 - `/favorites`: Show the user's favorite visualizations.
-- `/search`: A search page for finding visualizations.
