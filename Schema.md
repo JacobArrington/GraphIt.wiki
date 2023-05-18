@@ -1,0 +1,1 @@
+![Schema](https://res.cloudinary.com/dfnqaxcck/image/upload/v1684446769/GraphIt_hjrb81.png)
