@@ -9,8 +9,8 @@
 <details>
 <summary>Data Management</summary>
 
-- As a user, I want to upload my own CSV, JSON, or Excel files so that I can use them to create visualizations.
-- As a user, I want to manually input data so that I can quickly create simple visualizations without needing to upload a file.
+- As a user, I want to upload my own CSV, JSON, or  files so that I can use them to create visualizations.
+- As a user, I want to be able to share my files with others so they can use them
 
 </details>
 
@@ -19,7 +19,8 @@
 
 - As a user, I want to choose the type of visualization (e.g., bar chart, line chart) for my data so that I can present my data in the most suitable format.
 - As a user, I want to customize the color and size of my visualizations to match my preferences or branding.
-- As a user, I want to save and update my visualizations so that I can come back and refine them over time.
+
+
 
 </details>
 
@@ -35,7 +36,7 @@
 <summary>Viewing and Sharing Visualizations</summary>
 
 - As a user, I want to set my visualizations as public or private so that I can control who can see them.
-- As a user, I want to share my visualizations with others so that I can get feedback or collaborate on data analysis.
+
 
 </details>
 
