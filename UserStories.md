@@ -48,9 +48,9 @@
 </details>
 
 <details>
-<summary>Search</summary>
+<summary>Discovery</summary>
 
-- As a user, I want to search for visualizations by title or description so that I can easily find what I'm looking for.
+- As a user, I want to see all public graphs 
 
 </details>
 
