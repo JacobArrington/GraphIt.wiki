@@ -1,24 +1,19 @@
-Welcome to the GraphIt wiki!
+# Welcome to the GraphIt Wiki!
 
-GraphIt is a Genaral purpose data visulization website that takes in csv and json files and converts them to stunning visulizations 
+GraphIt is a general-purpose data visualization website that takes in CSV and JSON files and converts them into stunning visualizations.
 
+## Technologies Used
 
-Languages, frameworks libraries, and api's used in development
+Here are the languages, frameworks, libraries, and APIs used in the development of GraphIt:
 
-Javascript 
-html/css
-python 
-flask 
-sqlalchemy
-react 
-redux 
-recharts 
-pandas 
-google cloud services 
+- **Languages**: Javascript, HTML/CSS, Python
+- **Frameworks**: Flask, React, Redux
+- **Libraries**: Recharts, Pandas
+- **APIs/Services**: SQLAlchemy, Google Cloud Services
 
 
-you can veiw the production website [here](https://graphit.onrender.com)
 
+You can view the live application [here](https://graphit.onrender.com). Enjoy exploring and creating your own stunning visualizations!
 
 
 
