@@ -9,9 +9,9 @@ Here are the languages, frameworks, libraries, and APIs used in the development 
 - **Languages**: Javascript, HTML/CSS, Python
 - **Frameworks**: Flask, React, Redux
 - **Libraries**: Recharts, Pandas, SQLAlchemy
-- **APIs/Services**:  Google Cloud Services
+- **APIs/Services**: Google Cloud Services
 
-
+## Visit the Website
 
 You can view the live application [here](https://graphit.onrender.com). Enjoy exploring and creating your own stunning visualizations!
 
