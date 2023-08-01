@@ -43,7 +43,6 @@ displays the detail about the graph contains the updateVisulization post update 
 ### modals and buttons
 
 * updated graph : user can change almost any thing about the graph except the type 
-
 ![](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/updateGraph.PNG)
 * delete graph : an alert popup
 ![delete popup](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/deleteGraph.PNG)
