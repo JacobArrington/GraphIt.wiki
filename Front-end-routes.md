@@ -1,8 +1,8 @@
 ## Frontend Routes
 
-- `/`: .
-![landing](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/graphit-Landing.PNG)
-- `/library`: The user's library, showing their files graphs and favorites 
+- `/`: the landing page of the website
+
+- `/library`: The user's library, showing their files graphs and favorites home page of a logged in user
 
 - `/graph`: Get all  Public visualizations.
 
