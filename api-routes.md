@@ -1,8 +1,9 @@
 ## Data File Routes
 
-- `POST /api/datafiles`: Upload a new data file.
-- `GET /api/datafiles/:id`: Get details for a specific data file.
-- `DELETE /api/datafiles/:id`: Delete a specific data file.
+- `POST /api/datafiles`: Upload a new file.
+- `GET /api/datafiles/:id`: Get details for a specific file.
+- `PUT /api/datafiles/:id`: update a file
+- `DELETE /api/datafiles/:id`: Delete a specific file.
 
 ## Visualization Routes
 
@@ -24,8 +25,4 @@
 - `GET /api/favorites`: Get a list of favorite visualizations for the current user.
 - `DELETE /api/favorites/:id`: Remove a visualization from favorites.
 
-## View Routes
-
-- `POST /api/views`: Record a view for a specific visualization.
-- `GET /api/views/:id`: Get the number of views for a specific visualization.
 
