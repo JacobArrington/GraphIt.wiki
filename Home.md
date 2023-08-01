@@ -8,8 +8,8 @@ Here are the languages, frameworks, libraries, and APIs used in the development 
 
 - **Languages**: Javascript, HTML/CSS, Python
 - **Frameworks**: Flask, React, Redux
-- **Libraries**: Recharts, Pandas
-- **APIs/Services**: SQLAlchemy, Google Cloud Services
+- **Libraries**: Recharts, Pandas, SQLAlchemy
+- **APIs/Services**:  Google Cloud Services
 
 
 
