@@ -17,6 +17,7 @@ the main point of interaction for the user it containes  owned and public files 
 *PostVisulizationModal the modal the post graphs allowing users to select what type of grap title description and width height and color  
 ![graphit modal ](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/graphModal.PNG)
 *Favorites: a list of clickable links to view your favorite Visulizatons
+![favlist](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/favdisplay.PNG)
 
 
 ## AllVisulizations:
