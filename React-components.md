@@ -6,26 +6,17 @@ the first page a non logged in user sees
 ## Library: 
 the main point of interaction for the user it containes  owned and public files  it also containes all owned visulizations and a list of users favorites it contains modals for uploading and updating files and adding new visulizations  
 ![Library](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/Library.PNG)
-### compontets and modals that live inside the library 
-### files
-* adding a new file
-
-![file upload modal ](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/fileUploadModal.PNG)
-
-* user owned public and non public files 
-
 ![owned files](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/ownedFiles.PNG)
 ![public files ](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/public%20files.PNG)
+### compontets and modals 
 
-* updating a file to remain private or public
- 
-![updating file ](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/update%20File.PNG)
-
-### GraphIt modal
-
-* the modal the post graphs allowing users to select what type of grap title description and width height and color  
-
+* PostFileModal: adding a new file
+![file upload modal ](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/fileUploadModal.PNG)
+* UpdateFileModal: updating a file to remain private or public
+ ![updating file ](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/update%20File.PNG)
+*PostVisulizationModal the modal the post graphs allowing users to select what type of grap title description and width height and color  
 ![graphit modal ](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/graphModal.PNG)
+*Favorites: a list of clickable links to view your favorite Visulizatons
 
 
 ## AllVisulizations:
@@ -36,7 +27,6 @@ the main point of interaction for the user it containes  owned and public files 
 displays the detail about the graph contains the updateVisulization post update also containes buttons to remove graphs and comment if you are the Original poster of the content 
 * graph user does not own 
 ![other user graph](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/graphwithcomment.PNG)
-
 * graph user owns
 ![owned graph](https://storage.googleapis.com/graphit_bucket/graphit%20Readme%20photos/graph%20detail.PNG)
 
