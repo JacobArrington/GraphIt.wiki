@@ -20,7 +20,6 @@ def convert_to_chart(file_name, file_type):
 
     mime_to_extension = {
         'text/csv': 'csv',
-        'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet': 'xlsx',
         'application/json': 'json'
     }
 
@@ -37,15 +36,13 @@ def convert_to_chart(file_name, file_type):
     else:
         raise ValueError("Unsupported file type")
 
-    if df is not None:
-        print(df.head)
 
     chart_data = []
     for index, row in df.iterrows():
         row_dict = row.to_dict()
         chart_data.append(row_dict)
 
-    print(chart_data[:5])
+    
     return chart_data
 ```
 
@@ -64,12 +61,12 @@ useEffect(() => {
                 setXAxisKey(key);
             }
             else if (typeof selectedFileData[0][key] === "number") {
-                setBarDataKey(key);
+                setDataKey(key);
             }
         });
     }
 }, [selectedFileData]);
 ```
-The useEffect hook goes through the keys of the first data row and checks the type of each value. If the value is a string, it sets the key as the xAxisKey. If it is a number, it sets the key as the barDataKey.
+The useEffect hook goes through the keys of the first data row and checks the type of each value. If the value is a string, it sets the key as the xAxisKey. If it is a number, it sets the key as the dataKey.
 
 This approach allows the chart to dynamically adapt to the structure of the input data.
